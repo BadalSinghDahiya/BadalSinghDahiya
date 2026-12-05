@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>B.Sc. Data Science Student </b>
+  <b>B.Sc. Data Science Student</b>
 </p>
 
 <p align="center">
@@ -53,11 +53,12 @@ Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on d
 
 | Project | Overview | Contribution |
 |---|---|---|
-| **[Jugnu](https://github.com/shubhdwd/Jugnu)** | Offline-first cognitive care and memory-support application designed for dementia patients and caregivers in low-connectivity regions. | AI/ML engineering & pitch presentation design |
-| **[Viranikosh](https://github.com/shubhdwd/Viranikoshh)** | Community-driven digital preservation platform for regional folk songs, oral histories, and intangible cultural heritage. | Frontend development & full pitch presentation design |
-| **[ZeroReuse-AI](https://github.com/nakhudarahma/ZeroReuse-AI)** | Privacy-focused image enhancement tool engineered to process user photos without database retention. | Core concept ideation & pitch presentation support |
-| **[AccessNX-AI](https://github.com/nakhudarahma/AccessNX-AI)** | AI-assisted web accessibility platform that detects UI accessibility barriers in dynamic web apps and suggests fixes. | Full pitch presentation design |
-| **[Sahasya](https://github.com/nakhudarahma/Sahasya)** | Women's safety platform featuring smart alerts, instant SOS, live location sharing, and secure evidence capture. | Full pitch presentation design |
+| **[Pramaan](https://github.com/BadalSinghDahiya/Pramaan)** | Verified, version-aware institutional notice chatbot with admin approval workflows and scoped answers backed by source proof. | Core concept ideation, complete AI/ML engineering & presentation support |
+| **[Jugnu](https://github.com/BadalSinghDahiya/Jugnu)** | Offline-first cognitive care and memory-support application designed for dementia patients and caregivers in low-connectivity regions. | Complete AI/ML engineering & presentation support |
+| **[Viranikosh](https://github.com/BadalSinghDahiya/Viranikoshh)** | Community-driven digital preservation platform for regional folk songs, oral histories, and intangible cultural heritage. | Complete concept ideation, complete frontend development & presentation support |
+| **[Sahasya](https://github.com/BadalSinghDahiya/Sahasya)** | Women's safety platform featuring smart alerts, instant SOS, live location sharing, and secure evidence capture. | Concept ideation & full pitch presentation design |
+| **[ZeroReuse-AI](https://github.com/BadalSinghDahiya/ZeroReuse-AI)** | Privacy-focused image enhancement tool engineered to process user photos without database retention. | Concept ideation & pitch presentation support |
+| **[AccessNX-AI](https://github.com/BadalSinghDahiya/AccessNX-AI)** | AI-assisted web accessibility platform that detects UI accessibility barriers in dynamic web apps and suggests fixes. | Full pitch presentation design |
 | **[Nirikshan](https://github.com/nakhudarahma/Nirikshan)** | Civic-tech reporting platform connecting communities, NGOs, and authorities to track child safety concerns. | Pitch presentation support |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
@@ -73,8 +74,8 @@ Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on d
 ## Hackathons & Research
 
 - **Maharashtra Avishkar Research Convention (2026):** Selected at the college level for *Nirikshan* and represented the institution at the inter-collegiate zonal round
-- **Google Solution Challenge 2026:** Built the complete pitch deck and product narrative for *Sahasya*
-- **TechXpression × CSI Hackathon 2026:** Shortlisted after Round 1 evaluation; structured problem framing and presentation flow
+- **TechXpression × CSI Hackathon 2026:** Qualified through Round 1 with *ZeroReuse-AI* and competed in Round 2 with *AccessNX-AI*; led concept ideation for Round 1 and designed the complete pitch deck for Round 2
+- **Google Solution Challenge 2026:** Conceptualized *Sahasya* and built the complete pitch deck and product narrative
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
