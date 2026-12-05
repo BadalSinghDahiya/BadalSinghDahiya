@@ -1,93 +1,98 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:C98B9B,100:6B4E71&text=Badal%20Singh%20Dahiya&fontColor=ffffff&fontSize=40&fontAlignY=50" width="100%" alt="Badal Singh Dahiya">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:4A2545,100:A8577E&text=Badal%20Singh%20Dahiya&fontColor=ffffff&fontSize=40&fontAlignY=50" width="100%" alt="Badal Singh Dahiya">
 </p>
 
 <p align="center">
-  <b>B.Sc Data Science Student</b> | B. K. Birla College of Arts, Science & Commerce, Kalyan
+  <b>B.Sc. Data Science Student </b>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/badalsinghdahiya"><img src="https://img.shields.io/badge/LinkedIn-6B4E71?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:badalsinghdahiya77@gmail.com"><img src="https://img.shields.io/badge/Email-B76E79?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/badalsinghdahiya"><img src="https://img.shields.io/badge/LinkedIn-4A2545?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:badalsinghdahiya77@gmail.com"><img src="https://img.shields.io/badge/Email-7B3F61?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
 ## About
 
-> Data Science undergraduate with a solid foundation in programming, databases and statistics. I work in Python, Java, C++ and SQL, and my commerce background in accountancy, Excel and Tally Prime with GST adds a business perspective to my data work.
+Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on data analytics, statistical modeling, SQL, and applied machine learning in Python. I enjoy working with structured data, designing clear analytical workflows, and building practical AI-driven solutions, supported by an earlier foundation in commerce and financial analysis.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
-## Tech and Tools
+## Open To
 
-![Python](https://img.shields.io/badge/Python-8E6C88?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-B76E79?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-6B4E71?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-9D5C63?style=flat&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Advanced_Excel-A0678F?style=flat&logo=microsoftexcel&logoColor=white)
-![Tally Prime](https://img.shields.io/badge/Tally_Prime-7A5C80?style=flat)
-![GitHub](https://img.shields.io/badge/GitHub-5B3A5E?style=flat&logo=github&logoColor=white)
+- **Data Science & Data Analytics or any Data related Internships**
+- **Hackathons, AI Projects, Research Conventions & Technical Collaborations**
 
-| Area | Topics |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
+
+## Skills & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Python-4A2545?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-633256?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Java-7B3F61?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/C%2B%2B-914B6F?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML_%26_CSS-7B3F61?style=flat-square&logo=html5&logoColor=white" alt="HTML & CSS">
+  <img src="https://img.shields.io/badge/JavaScript-633256?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Advanced_Excel-4A2545?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Advanced Excel">
+  <img src="https://img.shields.io/badge/Git-7B3F61?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
+
+| Area | Skills & Coursework |
 |---|---|
-| Data and statistics | Data Analytics, Descriptive and Inferential Statistics |
-| AI and ML | Machine Learning, Generative AI tools |
-| Databases | DBMS |
-| Web | Web Technologies |
-| Computer science | Algorithms, Discrete Mathematics, Computer Architecture |
-| Business | Accountancy, GST |
+| **Data Science & ML** | Data Analytics, Descriptive & Inferential Statistics, Machine Learning, Generative AI Tools, Data Ethics |
+| **Languages & Web** | Python, SQL, Java, C++, HTML, CSS, JavaScript, Git & GitHub |
+| **Databases & Systems** | Relational Database Management Systems (DBMS), Query Design, Computer Architecture |
+| **Algorithms & Math** | Design & Analysis of Algorithms, Discrete Mathematics & Graph Theory |
+| **Finance & Spreadsheets** | Advanced Excel, Tally Prime with GST, Accountancy, Corporate Finance, Budget Management |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
-## Team Projects
+## Projects
 
-| Project | What it does | My role |
+| Project | Overview | Contribution |
 |---|---|---|
-| **[Sahasya](https://github.com/nakhudarahma/Sahasya)** | A women's safety system designed to work before, during and after an emergency, with smart alerts, instant SOS, real-time location sharing, anonymous reporting and a secure evidence vault. Built for Google Solution Challenge 2026. | Documentation and presentation |
-| **[Nirikshan](https://github.com/nakhudarahma/Nirikshan)** | A community-driven platform that connects communities, NGOs and authorities to report and track child safety concerns across India. | Documentation and presentation |
-| **[Jugnu](https://github.com/shubhdwd/Jugnu)** | An offline-first app with cognitive games, memory support and caregiver tools for families caring for elders with dementia, built for rural and low-connectivity areas. | AI/ML |
-| **[AccessNX-AI](https://github.com/nakhudarahma/AccessNX-AI)** | Bridges the gap between detecting issues and fixing them in dynamic web applications, using AI to suggest solutions. | Documentation and presentation |
-| **[Viranikosh](https://github.com/shubhdwd/Viranikoshh)** | A community-driven platform to preserve India's intangible cultural heritage: folk songs, oral histories, rituals, crafts and festivals. Contributors upload cultural media, AI transcribes, translates and tags it, and the community verifies its accuracy. | Documentation and presentation |
-| **[ZeroReuse-AI](https://github.com/nakhudarahma/ZeroReuse-AI)** | A privacy-focused image enhancement app that improves a user's photo without storing it in any database, so the image is never retained or reused. | Documentation and presentation |
+| **[Jugnu](https://github.com/shubhdwd/Jugnu)** | Offline-first cognitive care and memory-support application designed for dementia patients and caregivers in low-connectivity regions. | AI/ML engineering & pitch presentation design |
+| **[Viranikosh](https://github.com/shubhdwd/Viranikoshh)** | Community-driven digital preservation platform for regional folk songs, oral histories, and intangible cultural heritage. | Frontend development & full pitch presentation design |
+| **[ZeroReuse-AI](https://github.com/nakhudarahma/ZeroReuse-AI)** | Privacy-focused image enhancement tool engineered to process user photos without database retention. | Core concept ideation & pitch presentation support |
+| **[AccessNX-AI](https://github.com/nakhudarahma/AccessNX-AI)** | AI-assisted web accessibility platform that detects UI accessibility barriers in dynamic web apps and suggests fixes. | Full pitch presentation design |
+| **[Sahasya](https://github.com/nakhudarahma/Sahasya)** | Women's safety platform featuring smart alerts, instant SOS, live location sharing, and secure evidence capture. | Full pitch presentation design |
+| **[Nirikshan](https://github.com/nakhudarahma/Nirikshan)** | Civic-tech reporting platform connecting communities, NGOs, and authorities to track child safety concerns. | Pitch presentation support |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
 ## Experience
 
-**Project Intern** | Kokan NGO India | Apr–Jul 2026 | Remote | 120 hours
+**Project Intern** · Kokan NGO India *(Apr 2026 – Jul 2026 · Remote · 120 Hours)*
+- Designed and maintained structured Excel datasets to organize, track, and validate operational records across initiatives
+- Conducted secondary research and compiled analytical summaries to support project reporting
 
-- Built and maintained structured Excel datasets to organise and track project information
-- Carried out research tasks and compiled findings to support the team's work
-- Completed the 120-hour remote internship across four months and received a certificate of completion
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+## Hackathons & Research
+
+- **Maharashtra Avishkar Research Convention (2026):** Selected at the college level for *Nirikshan* and represented the institution at the inter-collegiate zonal round
+- **Google Solution Challenge 2026:** Built the complete pitch deck and product narrative for *Sahasya*
+- **TechXpression × CSI Hackathon 2026:** Shortlisted after Round 1 evaluation; structured problem framing and presentation flow
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
 ## Education
 
-| Qualification | Institution | Period | Result |
+| Qualification | Institution | Period | Performance |
 |---|---|---|---|
-| **B.Sc Data Science** | B. K. Birla College of Arts, Science & Commerce, Kalyan | 2025–2028 | SGPI 9.36 (A+) after Semesters I and II · MAH-CET 2025: 98.59 percentile |
-| **HSC (Commerce)** | Holy Cross Convent High School and Junior College, Kalyan | 2023–2025 | 93.83% · 100/100 in Information Technology |
-| **SSC** | Bharatiya English High School, Kalyan | 2022–2023 | 80.00% |
+| **B.Sc. in Data Science** | B. K. Birla College of Arts, Science & Commerce, Kalyan | 2025 – 2028 | **Rank 1** · Sem III SGPI: **9.68** (A+) · Sem I & II SGPI: **9.36** (A+) · MAH-CET 2025: 98.59%ile |
+| **HSC (Commerce)** | Holy Cross Convent High School and Junior College, Kalyan | 2023 – 2025 | **Rank 1** · 93.83% (100/100 in Information Technology) |
+| **SSC** | Bharatiya English High School, Kalyan | 2022 – 2023 | **Rank 1** · 80.00% |
 
-Ranked 1st in both school and junior college; felicitated by Giants Group of Kalyan Metro.
+*Felicitated by Giants Group of Kalyan Metro for securing 1st Rank in institutional board examinations.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
 ## Certifications
 
-- IBM SkillsBuild: AI Fundamentals
-- Be10x: AI Tools Workshop (Mar 2026)
-- NIELIT: Course on Computer Concepts, CCC (Sep 2023)
-- Smartbyte Computer Education: Advanced Excel (Dec 2023)
-- Smartbyte Computer Education: Tally Prime with GST (Dec 2023)
-- B. K. Birla College: Certificate Course on Generative AI (2026)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C98B9B,100:6B4E71&height=2" width="100%" alt="">
-
-## Leadership and Achievements
-
-- Student Council Member, B. K. Birla College (2025–26)
-- Class Representative in school and junior college
-- Kokan Ambassador Award (3rd place), Kokan Summer Camp 2026
+- **IBM SkillsBuild** — AI Fundamentals
+- **B. K. Birla College** — Certificate Course on Generative AI (2026)
+- **NIELIT** — Course on Computer Concepts (CCC)
+- **Smartbyte Computer Education** — Advanced Excel & Tally Prime with GST
