@@ -15,7 +15,8 @@
 
 ## About
 
-Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on data analytics, statistical modeling, SQL, and applied machine learning in Python. I enjoy working with structured data, designing clear analytical workflows, and building practical AI-driven solutions, supported by an earlier foundation in commerce and financial analysis.
+Second-year B.Sc. Data Science undergraduate at B. K. Birla College with a background in commerce and financial analysis. I enjoy breaking down real-world problems into clear, structured workflows—combining data analysis, practical AI tools, and hands-on teamwork to build things that actually work.
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
@@ -59,15 +60,15 @@ Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on d
 | **[Sahasya](https://github.com/BadalSinghDahiya/Sahasya)** | Women's safety platform featuring smart alerts, instant SOS, live location sharing, and secure evidence capture. | Concept ideation & full pitch presentation design |
 | **[ZeroReuse-AI](https://github.com/BadalSinghDahiya/ZeroReuse-AI)** | Privacy-focused image enhancement tool engineered to process user photos without database retention. | Concept ideation & pitch presentation support |
 | **[AccessNX-AI](https://github.com/BadalSinghDahiya/AccessNX-AI)** | AI-assisted web accessibility platform that detects UI accessibility barriers in dynamic web apps and suggests fixes. | Full pitch presentation design |
-| **[Nirikshan](https://github.com/nakhudarahma/Nirikshan)** | Civic-tech reporting platform connecting communities, NGOs, and authorities to track child safety concerns. | Pitch presentation support |
+| **[Nirikshan](https://github.com/nakhudarahma/Avishkar)** | Civic-tech reporting platform connecting communities, NGOs, and authorities to track child safety concerns. | Pitch presentation support |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
-## Experience
+## Experience & Volunteering
 
-**Project Intern** · Kokan NGO India *(Apr 2026 – Jul 2026 · Remote · 120 Hours)*
-- Designed and maintained structured Excel datasets to organize, track, and validate operational records across initiatives
-- Conducted secondary research and compiled analytical summaries to support project reporting
+**Project Intern & Active Volunteer** · Kokan NGO India *(Apr 2026 – Present · Remote & On-Ground)*
+- **Project Internship (Apr 2026 – Jul 2026 · 120 Hours):** Designed and maintained structured Excel datasets to organize, track, and validate operational records across initiatives, and compiled analytical summaries for project reporting
+- **Community Volunteering (Apr 2026 – Present):** Continue to actively volunteer on-ground for social outreach drives and community welfare initiatives
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
@@ -76,6 +77,14 @@ Second-year B.Sc. Data Science undergraduate at B. K. Birla College focused on d
 - **Maharashtra Avishkar Research Convention (2026):** Selected at the college level for *Nirikshan* and represented the institution at the inter-collegiate zonal round
 - **TechXpression × CSI Hackathon 2026:** Qualified through Round 1 with *ZeroReuse-AI* and competed in Round 2 with *AccessNX-AI*; led concept ideation for Round 1 and designed the complete pitch deck for Round 2
 - **Google Solution Challenge 2026:** Conceptualized *Sahasya* and built the complete pitch deck and product narrative
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
+
+## Campus Leadership & Committees
+
+- **Committee Member · Training & Placement Cell (TPC), B. K. Birla College** *(2026 – Present)* — Assisting with student coordination, placement drives, and industry engagement activities
+- **Committee Member · Mpower COPE Committee, B. K. Birla College** *(2026 – Present)* — Contributing to campus mental health awareness initiatives and peer support activities
+- **Member · Student Council, B. K. Birla College** *(2025 – 2026)* — Supported first-year student representation and campus event coordination
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A2545,100:A8577E&height=2" width="100%" alt="">
 
